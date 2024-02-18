@@ -1,0 +1,2 @@
+1. `dotnet ef migrations add <stepName> --project "./Barbarosoft.TreeHouse.Repository.SqlRepository/Barbarosoft.TreeHouse.Repository.SqlRepository.csproj" --startup-project "Barbarosoft.TreeHouse.WebApi/Barbarosoft.TreeHouse.WebApi.csproj"`
+1. `dotnet ef database update --project "./Barbarosoft.TreeHouse.Repository.SqlRepository/Barbarosoft.TreeHouse.Repository.SqlRepository.csproj" --startup-project "Barbarosoft.TreeHouse.WebApi/Barbarosoft.TreeHouse.WebApi.csproj"`
